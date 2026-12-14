@@ -1,0 +1,172 @@
+/* إعادة ضبط الهوامش والخطوط */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9; /* الخلفية الرمادية الفاتحة أسفل الصفحة */
+    color: #333;
+}
+
+/* شريط التنقل العلوي الأزرق الداكن */
+.navbar {
+    background-color: #1d4e79;
+    color: #ffffff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo {
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    padding-bottom: 4px;
+    transition: opacity 0.2s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff; /* الخط الأبيض تحت الرابط النشط */
+}
+
+/* القسم الأبيض العلوي للعنوان */
+.page-header {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.page-header h1 {
+    color: #1d4e79;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.page-header p {
+    color: #6b7280;
+    font-size: 15px;
+}
+
+/* حاوية الجدول الرئيسية (لتوسيط الجدول وإبعاده عن الحواف) */
+.results-section {
+    max-width: 1150px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.results-header {
+    margin-bottom: 15px;
+}
+
+.results-header h2 {
+    color: #1d4e79;
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.results-header p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* الكارت الأبيض المحيط بالجدول */
+.table-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead {
+    background-color: #f8fafc;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+th {
+    padding: 15px 20px;
+    color: #1d4e79;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+td {
+    padding: 15px 20px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 14px;
+    color: #374151;
+}
+
+tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.book-title {
+    font-weight: 600;
+    color: #111827;
+}
+
+.empty-msg {
+    text-align: center;
+    padding: 30px;
+    color: #6b7280;
+}
+
+/* شارات الحالات (Badges) */
+.status-badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+    text-transform: capitalize;
+}
+
+.status-badge.pending {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.status-badge.approved,
+.status-badge.borrowed {
+    background-color: #dbeafe;
+    color: #1d4e79;
+}
+
+.status-badge.returned {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.status-badge.rejected {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}

@@ -1,0 +1,359 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f4f8;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    background: #214f78;
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.logo span {
+    margin-right: 8px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.navbar nav a:hover {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+/* Header */
+.page-header {
+    background: white;
+    text-align: center;
+    padding: 40px 5%;
+    border-bottom: 1px solid #dce4ec;
+}
+
+.page-header h1 {
+    color: #214f78;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.page-header p {
+    color: #666;
+    font-size: 15px;
+}
+
+/* Messages */
+.message {
+    text-align: center;
+    padding: 12px;
+    margin: 20px auto 0;
+    max-width: 1150px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.message.success {
+    background: #e8f5e9;
+    color: #246b35;
+}
+
+.message.error {
+    background: #fdecea;
+    color: #b71c1c;
+}
+
+/* Container & Sections */
+.container {
+    max-width: 1150px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.section-block {
+    margin-bottom: 45px;
+}
+
+.section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.section-top h2 {
+    color: #214f78;
+    font-size: 21px;
+    margin-bottom: 4px;
+}
+
+.section-top p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Table Card */
+.table-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    min-width: 750px;
+}
+
+th {
+    background: #f8fafc;
+    color: #214f78;
+    padding: 14px 16px;
+    border-bottom: 2px solid #e6edf4;
+    font-size: 14px;
+}
+
+td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #f0f4f8;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+tbody tr:hover {
+    background: #f9fbfd;
+}
+
+.thumb-img {
+    width: 45px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+.empty-msg {
+    text-align: center;
+    padding: 25px;
+    color: #888;
+}
+
+.muted-text {
+    color: #999;
+    font-size: 13px;
+}
+
+/* Status Badges */
+.badge {
+    padding: 5px 11px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.badge.pending {
+    background: #fef5e7;
+    color: #d35400;
+}
+
+.badge.approved, .badge.borrowed {
+    background: #e6edf4;
+    color: #214f78;
+}
+
+.badge.available, .badge.returned {
+    background: #e8f5e9;
+    color: #23834a;
+}
+
+.badge.rejected {
+    background: #fdecea;
+    color: #c0392b;
+}
+
+/* Buttons */
+.primary-btn {
+    background: #214f78;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.primary-btn:hover {
+    background: #173b5c;
+}
+
+.full-width {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.actions-cell {
+    white-space: nowrap;
+}
+
+.btn-approve, .btn-reject, .btn-return, .btn-edit {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    margin-right: 4px;
+}
+
+.btn-approve {
+    background: #23834a;
+    color: white;
+}
+
+.btn-approve:hover {
+    background: #1b6639;
+}
+
+.btn-reject {
+    background: #fdecea;
+    color: #c0392b;
+}
+
+.btn-reject:hover {
+    background: #fadbd8;
+}
+
+.btn-return {
+    background: #214f78;
+    color: white;
+}
+
+.btn-return:hover {
+    background: #173b5c;
+}
+
+.btn-edit {
+    background: #e6edf4;
+    color: #214f78;
+}
+
+.btn-edit:hover {
+    background: #cbd8e4;
+}
+
+/* Modal System (Pure CSS) */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.65);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.modal:target {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    width: 100%;
+    max-width: 460px;
+    padding: 25px;
+    border-radius: 10px;
+    position: relative;
+    margin: auto;
+}
+
+.modal-content h2 {
+    color: #214f78;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.close-x {
+    position: absolute;
+    right: 18px;
+    top: 10px;
+    text-decoration: none;
+    color: #333;
+    font-size: 28px;
+}
+
+.close-x:hover {
+    color: #c0392b;
+}
+
+.modal-content label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 13px;
+    color: #444;
+}
+
+.modal-content input,
+.modal-content select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.cancel-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+    padding: 10px;
+    background: #e6edf4;
+    color: #214f78;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.cancel-btn:hover {
+    background: #cbd8e4;
+}
